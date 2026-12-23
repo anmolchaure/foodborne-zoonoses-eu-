@@ -16,7 +16,7 @@ rm(list = ls())
 # ==============================================================================
 # config
 # ==============================================================================
-cases_csv <- "ecdc_cases_2014_2023.csv"
+cases_csv <- "data/ecdc_cases_2014_2023.csv"
 
 # ERA5 download is cached here, so it only runs on first launch
 climate_cache <- "data/era5_country_yearly.rds"
