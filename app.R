@@ -22,9 +22,17 @@ cases_csv <- "ecdc_cases_2014_2023.csv"
 climate_cache <- "data/era5_country_yearly.rds"
 
 
-lop <- c("shiny", "bslib", "bsicons", "data.table", "leaflet", "jsonlite",
-         "giscoR", "sf", "countrycode", "plotly", "DT")
-invisible(lapply(lop, library, character.only = TRUE))
+library(shiny)
+library(bslib)
+library(bsicons)
+library(data.table)
+library(leaflet)
+library(jsonlite)
+library(giscoR)
+library(sf)
+library(countrycode)
+library(plotly)
+library(DT)
 
 
 # ==============================================================================
