@@ -3,7 +3,7 @@
 Interactive Shiny dashboard showing **salmonellosis** and **campylobacteriosis** cases
 in EU/EEA countries next to **temperature** and **precipitation** (ERA5), 2014–2023.
 
-**Live app:** _add your Connect Cloud link here_
+**Live app:** https://chaurea.shinyapps.io/foodbornezoonoses_explorer/
 
 Final project for *Presentation of Environmental Data* (PED), Czech University of Life Sciences Prague.
 
