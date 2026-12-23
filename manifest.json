@@ -3140,6 +3140,12 @@
     "data/era5_country_yearly.rds": {
       "checksum": "ecb00cd2fd3bfde3c1239a11efe20bf5"
     },
+    "data/salm_cases_ecdc_2014_2023.csv": {
+      "checksum": "9bcc182897a8bf9c67eac8b06ccf0789"
+    },
+    "foodborne-zoonoses-eu.zip": {
+      "checksum": "e35de8c4f917e0193488bd217b234826"
+    },
     "README.md": {
       "checksum": "1496374292bbea3bf7c996f9f30a74b0"
     }
