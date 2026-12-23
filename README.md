@@ -1,7 +1,6 @@
 # Foodborne Zoonoses across EU explorer
 
-Interactive Shiny dashboard showing **salmonellosis** and **campylobacteriosis** cases
-in EU/EEA countries next to **temperature** and **precipitation** (ERA5), 2014–2023.
+Interactive Shiny dashboard linking salmonellosis and campylobacteriosis cases in EU/EEA countries to temperature and precipitation (ERA5), 2014–2023.
 
 **Live app:** https://chaurea.shinyapps.io/foodbornezoonoses_explorer/
 
